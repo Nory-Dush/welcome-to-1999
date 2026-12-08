@@ -3,7 +3,7 @@ History of internet and practice HTML/CSS repo
 
 ---
 
-## Get Started (no command line needed)
+## Get Started 
 
 1. **Fork** – At the top right of this page, click **Fork**. A **Create a new fork** page opens. Keep the default settings and click **Create fork**.
 2. **Codespace** – On *your* fork, click the green **Code** button, then the **Codespaces** tab, then **Create codespace on main**. Wait for it to load.
@@ -13,7 +13,15 @@ History of internet and practice HTML/CSS repo
 5. **Save your work** – Click the **Source Control** icon. Type a message, click **Commit**, then click **Sync Changes**.
 
 ---
+## Links
 
+**HTML** controls a page's **content**: the words, images, links, lists and tables. **CSS** controls its **style**: colors, fonts, sizes, spacing and backgrounds. These two sites teach you how to do each one:
+
+* [W3Schools HTML](https://www.w3schools.com/html/) – Change **content**: look up any tag.
+* [W3Schools CSS](https://www.w3schools.com/css/) – Change **style**: look up colors, fonts, borders, and more.
+* [Coolors](https://coolors.co/) – Pick colors and copy their hex codes.
+* [Gifcities](https://gifcities.org/) – Early web GIFs.
+* [90s Backgrounds](https://pixelmoondust.neocities.org/archives/archivedtiles/backgroundsindex) – Tiled backgrounds.
 ---
 
 ## Try These (any order)
@@ -37,14 +45,22 @@ Save after each change and watch your page update.
 
 ---
 
-## Links
+## Extra Challenges
 
-* [W3Schools HTML](https://www.w3schools.com/html/) – Look up any tag.
-* [W3Schools CSS](https://www.w3schools.com/css/) – Look up colors, fonts, borders, and more.
-* [Coolors](https://coolors.co/) – Pick colors and copy their hex codes.
-* [Gifcities](https://gifcities.org/) – Early web GIFs.
-* [90s Backgrounds](https://pixelmoondust.neocities.org/archives/archivedtiles/backgroundsindex) – Tiled backgrounds.
+Done with the list above? Try these. Use the links below to figure them out.
 
+**HTML** (in `index.html`)
+
+11. Add one more site to the "Internet in the 1990s" list. Copy an `<li>...</li>` line and change the words.
+12. Add a new link to "Kewl Links." Copy a `<p><a href="...">...</a></p>` line and change the link and words.
+13. Add a row to the download-speed table for a modern file, like a 50 GB video game. Copy a `<tr>...</tr>` block and change each `<td>`.
+
+**CSS** (in the `.css` file)
+
+14. Change the purple subheading color. Find `h2 { color: #6A0DAD; }` and pick a new color from Coolors.
+15. Change the table's header color. Find `th { background-color: #eee; }` and change it.
+
+---
 
 ## Extension
 
