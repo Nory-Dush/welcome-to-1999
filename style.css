@@ -2,13 +2,13 @@
 body {
     font-family: Arial, sans-serif;
     margin: 20px;
-    color: #333;
+    color: #1d3922a5;
     text-align: center;
 
-    cursor: url('cursor.png') 0 0, auto;
+    cursor: url('https://www.google.com/search?sca_esv=be61620d871ae623&rlz=1CAVKSC_enUS1229&sxsrf=AKL5yDiw5zZfA7g2CCzKkH2rXef2xfM74w:1796834258478&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdbYfq_upmJPcFgYr-v9gSTVyD5sdmH9TPzYOdGBFKOTmwRHfjznPgw66KUD0uZp77Ujns70N0XDbOrVoNljNfhqiG_wit0omtt94xd9wL1PDymIlDuqgPmojAyuT64tDQM3oAPm7GQ8qtUa2_Wh-aHrGQ2Hz2hxs9riCLZHTcs1S1NgDg&q=light+green+background&sa=X&ved=2ahUKEwjOgsmd4caYAxVtC3kGHW4AHvsQtKgLegQIHBAB&biw=1536&bih=791&dpr=1.25&safe=active&ssui=on#sv=CAMSURoyKhBlLS0zbmxscEtSY3hqLVpNMg4tM25sbHBLUmN4ai1aTToOQ3RhdmJlaW8tV2kxZU0gBCoXCgFzEhBlLS0zbmxscEtSY3hqLVpNGAEwARgHIKao-qgBSggQAhgBIAIoAQ.png') 0 0, auto;
 
     /* Layered background: GIF behind a semi-solid color */
-    background-image: url('00002-tile.gif');
+    background-image: url('https://thumbs.dreamstime.com/b/light-green-background-paper-page-light-texture-paper-creativity-green-wallpaper-bright-green-canvas-green-wall-light-green-123564668.jpg');
     background-repeat: repeat;
     background-position: top left;
      /* stays on top of GIF */ /* optional: blends the GIF and color */
@@ -44,7 +44,7 @@ h1 {
     padding-bottom: 5px;
 }
 h2 {
-    color: #6A0DAD;
+    color: #0d2607;
 }
 h3 {
     color: #82750B;
